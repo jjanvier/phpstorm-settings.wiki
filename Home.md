@@ -2,7 +2,7 @@ This repo allows to sync our PhpStorm IDE configurations.
 
 It comes from my pim-enterprive-dev configuration.
 
-The documentation of this feature is located here.
+The documentation of this feature is located [here](https://www.jetbrains.com/help/phpstorm/sharing-your-ide-settings.html#settings-repository).
 
 If you want to use this configuration on your PC:
 
